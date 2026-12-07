@@ -1,6 +1,12 @@
 
 # Course Scheduling - Algorithms Assignment 1
 
+## Team Members
+
+- Samy Mansour
+- Ameen Abd Alkader
+- Moamen Rayan
+
 ## Project Description
 
 This project solves three course scheduling problems
